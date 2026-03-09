@@ -1,0 +1,17 @@
+version: "3.9"
+
+services:
+
+  paddle-ocr:
+    build: ./ocr
+    container_name: paddle-ocr
+    ports:
+      - "5000:5000"
+
+  document-api:
+    build: ./api
+    container_name: document-api
+    ports:
+      - "8080:8080"
+    depends_on:
+      - paddle-ocr

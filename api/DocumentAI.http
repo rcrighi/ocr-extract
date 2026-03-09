@@ -1,0 +1,6 @@
+@DocumentAI_HostAddress = http://localhost:5068
+
+GET {{DocumentAI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
